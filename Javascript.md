@@ -1,7 +1,22 @@
 Js question
 1. Kiểu dữ liệu trong js 
-     - type
-     - typeof
+     1. Type
+          - Nguyên thủy
+             + string
+             + number
+             + boolean
+             + NaN
+             + Undefined
+             + Symbol
+
+          - Phức tạp
+             + Array
+             + Object
+             + Function
+
+     2. Typeof
+
+        
 2. Tham chiếu, tham trị
 
 3. i++ và ++i
