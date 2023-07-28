@@ -1,4 +1,5 @@
 Angular question
+
 1.git cơ bản?
 
 2. Chức năng các thư mục trong ứng dụng Angular
@@ -17,9 +18,9 @@ Angular question
 
 9. Directive
 
-10.Hoslistener và Hosbinding
+10. Hoslistener và Hosbinding
 
-11.Giao tiếp giữa 2 component
+11. Giao tiếp giữa 2 component
 
 12. Lifecycle
 
@@ -43,4 +44,4 @@ Angular question
 
 22.Rxjs
 
-23. ngRx
+23.ngRx
