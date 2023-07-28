@@ -1,7 +1,7 @@
 Angular question
 
 1. git cơ bản?
-## ok ok
+> ok
 
 2. Chức năng các thư mục trong ứng dụng Angular
 
