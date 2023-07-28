@@ -7,18 +7,26 @@ Angular question
       - git commit -m "message": commit cần thiết để đẩy lên repo
       - git log: hiển thị các commit hiện tại trong repo
       - git commit --amend: đổi tên commit
-      - git reset: lùi về commit cần sửa
+      - git reset: lùi về commit cần sửa 
+
                    + có 3 trạng thái: soft/mixed/hard (git reset --hard HEAD~1)
+
                    + cú pháp: git reset soft/mixed/hard
+
                    + git hard: xóa tất
+
                    + git soft: giữ lại commit ( đưa về trạng thái staged change - đã add vào repo nhưng chưa chưa commit)
+
                    + git mixed: giữ lại commit ( đưa về trạng thái changes - chưa add vào repo)
+
                    + git reset --hard HEAD: đưa về trang thái lúc pull về.
+
       - git branch: các nhánh trong git, mặc định nhánh master
       - git checkout: chuyển branch khác nhau
       - git checkout -b: tạo branch mới
       - git pull: kéo code từ github về
       - git branch -D ten_branch: xóa 1 branch
+
 2. Chức năng các thư mục trong ứng dụng Angular
 
 3. Angular là gì>
