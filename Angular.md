@@ -1,6 +1,6 @@
 Angular question
 
-1.git cơ bản?
+1. git cơ bản?
 
 2. Chức năng các thư mục trong ứng dụng Angular
 
@@ -10,7 +10,7 @@ Angular question
 
 5. Component
 
-6.Decorator
+6. Decorator
 
 7. Encapsulation
 
@@ -40,8 +40,8 @@ Angular question
 
 20. Module
 
-21.DI
+21. DI
 
-22.Rxjs
+22. Rxjs
 
-23.ngRx
+23. ngRx
