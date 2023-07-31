@@ -27,7 +27,8 @@ CSS question.
 
         - ĐƯợc chia làm 4 thành phần lần lượt là: content > padding > border > margin
 
-4 Box-sizing
+4. Box-sizing
+
         - Box-sizing:border-box 
 
 5. Animation
