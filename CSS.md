@@ -39,7 +39,10 @@ CSS question.
 
 8. Căn giữa hoàn hảo
 
-        positon, dùng flex
+        - positon
+            + class cha position:relative
+
+            + class con position: absolute, top:50%, left:50%, transform:translate(-50%, -50%).
 
 9. Các cách chia layout
 
