@@ -29,7 +29,16 @@ CSS question.
 
 4. Box-sizing
 
-        - Box-sizing:border-box 
+        - Box-sizing:content-box
+           
+            + width = width + padding-left + padding-right + border-left + border-right
+            + height = hight + padding-top + padding-button + border-top + border-button
+
+        - box-sizing: border-box
+              
+            + width va height bao gom ca padding va border
+
+
 
 5. Animation
 
