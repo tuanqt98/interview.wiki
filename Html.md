@@ -22,3 +22,18 @@
 5. Attribute và property
 
 6. Canvas và svg
+
+
+7. Quá trình xây dựng 1 website
+    
+     - Define (xác định)
+           
+          + Xác định trang web dành cho ai
+          + Trang web dùng để làm gì
+      - Plan ( Kế hoạch )
+          
+      - Sketch ( phác thảo bố cục)
+      - Design và build
+      - test và tối ưu
+      - launch
+      - maintain và update
