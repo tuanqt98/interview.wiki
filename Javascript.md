@@ -20,14 +20,25 @@ Js question
 2. Tham chiếu, tham trị
 
 3. i++ và ++i
+       - i++ : toán tử ++ là hậu tố sẽ tăng giá trị lên 1 đơn vị và trả về giá trị trước khi tăng
+       - ++i : toán tử ++ là tiền tố sẽ tăng giá trị lên 1 đơn vị và trả về giá trị sau khi đã được tăng....
 
 4. khác nhau giữa var, let và const
+       - Khai báo lại: var khai báo lại được, let và const thì không
+       - cập nhật giá trị: var và let thì không, const thì cập nhật được giá trị khi có khiểu là object
+       - scope: var global scope, function scope , let và const là block scope
+       - hoisting: var thì có hoisting , let và const thì không.
 
 5. Falty và truthy
+       - 0 , false, '', NaN, null, undefined
 
 6. Scope & scope chain
 
 7. Function
+
+      - Là một khối mã, tạo ra để thực hiện một công việc cụ thể
+      - Tính chất: Không thực thi khi định nghĩa, chỉ thức thi khi được gọi, có thể nhận tham số, có thể trả về 1 giá trị
+
 
 8. Hoisting
 
