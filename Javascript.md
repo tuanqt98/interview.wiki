@@ -14,7 +14,12 @@ Js question
              + Object
              + Function
 
-     2. Typeof
+     2. Chuỗi
+         
+            - length : ktra độ dài của chuỗi
+            - indexOf : tìm vị trí ptu trong chuỗi str.indexOf('tuan') ( tìm thấy trả ra vị trí, không tìm thấy trả về -1)
+            - slice( vị trí đầu, vị trí cuối) : cắt chuỗi
+            - 
 
         
 2. Tham chiếu, tham trị
