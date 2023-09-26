@@ -46,6 +46,13 @@ Js question
        - 0 , false, '', NaN, null, undefined
 
 6. Scope & scope chain
+        
+       - scope: phạm vi hoạt động của một biến
+       - 3 loại scope:
+              1. global scope:
+              2. block scope
+              3. function scope
+              4. lexical scope:
 
 7. Function
 
@@ -54,6 +61,8 @@ Js question
 
 
 8. Hoisting
+      
+      - là cơ chế của js mà nó sẽ đưa phần khai báo của biến hoặc hàm lên trên đầu phạm vi trong cái scope của nó.
 
 9. Cloruse
 
@@ -106,5 +115,8 @@ Js question
 27. Operator ?? và .?
 
 28. for..of , for..in
+         
+       - for..off; lặp qua các value
+       - for..in lặp qua key
 
 
