@@ -18,9 +18,14 @@ Js question
          
             - length : ktra độ dài của chuỗi
             - indexOf : tìm vị trí ptu trong chuỗi str.indexOf('tuan') ( tìm thấy trả ra vị trí, không tìm thấy trả về -1)
-            - slice( vị trí đầu, vị trí cuối) : cắt chuỗi
-            - 
-
+            - slice( vị trí đầu, vị trí cuối) : cắt chuỗi không bao gồm vị trí cuối. 
+            - toLowerCase và toUpperCase
+            - trim(): loại bỏ khoảng trắng
+            - charAt(): truyền vào vị trí và trả về ký tự trong chuỗi, trả về chuỗi rỗng nằm ngoài độ dài
+            - concat(): nối chuỗi
+            - substr(): trích xuất 1 chuỗi cụ thể
+            - split(): chuỗi thành mảng
+             - 
         
 2. Tham chiếu, tham trị
 
@@ -69,6 +74,18 @@ Js question
 17. JS synchonous và Async
 
 18. Array
+         
+         - join(): mảng về chuỗi
+         - concat(): ghép mảng
+         - reverse(): đảo mảng
+         - sort(): sắp xếp mảng
+         - inclues(): trả về true nếu có giá trị , false không tìm thấy
+         - some(): trả về true nếu 1 ptu trùng khớp, không có ptu nào trùng khớp thì trả về false
+         - every(): trả về true nếu mỗi ptu trùng khớp, không thì false
+         - length(): kiểm tra độ dài
+         - pop(), push(), shift(), unshift()
+         - slice(pStart, pEnd): cắt mảng không bao gồm pEnd
+         - splice(pstart, deleteCount, item1,2,3): loại bỏ 1 hoặc nhiều ptu trong mảng
 
 19. Dom và Event
 
